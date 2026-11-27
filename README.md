@@ -6,10 +6,11 @@
 
                           
  <p align="center"> ok i dont know what to add here 
-    <p align="center"> <img width="336" height="290" alt="207165651600479679" src="https://github.com/user-attachments/assets/2cde3dcc-b3e4-4d0a-bc48-ee63e2b59f0a" />
+    <p align="center"> <img width="735" height="803" alt="download (3)" src="https://github.com/user-attachments/assets/ece66884-8187-4b26-888c-3d3026749589" />
 
 
    
   ​ ​​​ ​​  ㅤ
+
 
 
