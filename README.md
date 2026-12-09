@@ -13,13 +13,15 @@
 
                           
  <p align="center">  
-<img width="449" height="445" alt="1134203487442596142" src="https://github.com/user-attachments/assets/82257669-ba45-4d06-9951-90f7ef45bb99" />
+<img width="349" height="170" alt="700732023271169429" src="https://github.com/user-attachments/assets/779c0969-0320-494d-b7e8-dc4b5656e1a3" />
+
+
 
 
 
 
  <p align="center"> ㅤ
  ㅤ
- <p align="center"> ㅤ
- <p align="center"> ㅤ omg dni so hard if u use dog whistles even as a "joke" -_-
+ <p align="center"> ㅤomg dni so hard if u use dog whistles even as a "joke" -_-
+ <p align="center"> ㅤ 
   <p align="center"> ㅤ
