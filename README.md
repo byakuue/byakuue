@@ -2,6 +2,7 @@
 
 
 
+
 <p align="center">
   <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fkimmui7&label=donut&countColor=%23697689&style=flat" alt="Visitors">
 </p>
@@ -14,7 +15,7 @@
 
                           
  <p align="center">  
-<img width="349" height="170" alt="700732023271169429" src="https://github.com/user-attachments/assets/779c0969-0320-494d-b7e8-dc4b5656e1a3" />
+<img width="436" height="514" alt="bro always appears randomly" src="https://github.com/user-attachments/assets/2c6ae6d5-314e-49ec-a27f-ca5a6de2f261" />
 
 
 
