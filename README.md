@@ -12,8 +12,7 @@
 </div>
 
                           
- <p align="center">  
-<p align="center"> <img width="436" height="514" alt="bro always appears randomly" src="https://github.com/user-attachments/assets/2c6ae6d5-314e-49ec-a27f-ca5a6de2f261" /> hiㅤ 
+<p align="center"><img width="239" height="261" alt="𝑁𝑎𝑔𝑖𝑡𝑜𝑜♡︎♡︎" src="https://github.com/user-attachments/assets/f60a8787-623e-4d27-9e86-e47a014ac0f4" /> 
  ㅤ
  <p align="center"> ㅤomg dni so hard if u use dog whistles even as a "joke" -_-
  <p align="center"> ㅤ 
