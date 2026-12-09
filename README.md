@@ -5,8 +5,8 @@
 </p>
 
                           
- <p align="center"> ok i dont know what to add here 
-    <p align="center"> <img width="535" height="603" alt="download (3)" src="https://github.com/user-attachments/assets/ece66884-8187-4b26-888c-3d3026749589" />
+ <p align="center">  
+    <p align="center"> <img width="349" height="236" alt="Screenshot_8-12-2026_155446_discord com" src="https://github.com/user-attachments/assets/108ef707-f498-409f-b11c-4106f1757665" />
 
 
    
