@@ -15,7 +15,7 @@
 
                           
  <p align="center">  
-<img width="436" height="514" alt="bro always appears randomly" src="https://github.com/user-attachments/assets/2c6ae6d5-314e-49ec-a27f-ca5a6de2f261" />
+<img width="436" height="514" alt="bro always appears randomly" src="https://github.com/user-attachments/assets/2c6ae6d5-314e-49ec-a27f-ca5a6de2f261" /> hi
 
 
 
