@@ -18,8 +18,8 @@
 
 
 
- <p align="center"> ㅤomg dni so hard if u use dog whistles even as a joke -_-
+ <p align="center"> ㅤ
  ㅤ
  <p align="center"> ㅤ
- <p align="center"> ㅤ
+ <p align="center"> ㅤ omg dni so hard if u use dog whistles even as a "joke" -_-
   <p align="center"> ㅤ
