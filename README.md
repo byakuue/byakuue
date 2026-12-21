@@ -13,7 +13,7 @@
 </div>
 
                           
-<p align="center"><img width="400" height="254" alt="leen" src="https://github.com/user-attachments/assets/6227f171-534d-423e-b413-473e134bd078" /> 
+<p align="center"><img width="300" height="214                                                                  4" alt="leen" src="https://github.com/user-attachments/assets/6227f171-534d-423e-b413-473e134bd078" /> 
  ㅤ
  <p align="center"> ㅤomg dni so hard if u use dog whistles even as a "joke" -_-
  <p align="center"> ㅤ 
