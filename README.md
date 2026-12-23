@@ -17,6 +17,6 @@
 <p align="center"><img width="401" height="285" alt="f76e0e211065506ef793df28c11b4a8b" src="https://github.com/user-attachments/assets/a5e22cee-a285-42c2-80e4-c83c6e419d69" />
 
  
- <p align="center"> ㅤwhen f
+ <p align="center"> ㅤi like
  <p align="center"> ㅤ 
   <p align="center"> ㅤ
