@@ -9,7 +9,7 @@
 
 <div class="links">
     <p align="center"><a href="https://deco-my-tree.net/t/pn3bLK">tree</a>ㅤ♡ㅤ
-    <a href="https://tsuharuslop.atabook.org/">積book</a>
+    <a href="https://ilycdie.atabook.org/">積book</a>
 </div>
 
   <p align="center">
