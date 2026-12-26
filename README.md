@@ -8,7 +8,8 @@
   <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fkimmui7&label=donut&countColor=%23697689&style=flat" alt="Visitors">
 
 <div class="links">
-    <p align="center"><a href="https://deco-my-tree.net/t/pn3bLK">tree</a>ㅤ♡ㅤ
+    <p align="center"> ㅤ
+    ㅤ♡ㅤ
     <a href="https://ilycdie.atabook.org/">積book</a>
 </div>
 
